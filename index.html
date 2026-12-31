@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Sebelum Jam Dua Belas</title>
+  </head>
+  <body>
+    <main id="app" aria-label="Layar permainan Sebelum Jam Dua Belas">
+      <div id="ui-layer" aria-live="polite">
+        <div class="hud-top-right">
+          <button
+            id="btn-toggle-mute"
+            class="hud-pill hud-mute-btn"
+            type="button"
+            aria-pressed="false"
+            title="Bisukan atau aktifkan suara (M)"
+          >
+            Suara: On
+          </button>
+          <button
+            id="btn-toggle-quests"
+            class="hud-pill"
+            type="button"
+            aria-pressed="false"
+            title="Buka atau tutup daftar tugas (Tab)"
+          >
+            Tugas
+          </button>
+          <button
+            id="btn-toggle-touch"
+            class="hud-pill"
+            type="button"
+            aria-pressed="false"
+            title="Tampilkan atau sembunyikan kontrol sentuh"
+          >
+            Kontrol Sentuh
+          </button>
+        </div>
+        <div class="hud-hint" id="hud-hint">
+          <span><kbd>WASD</kbd> / <kbd>Panah</kbd> Gerak</span>
+          <span>•</span>
+          <span><kbd>E</kbd> / <kbd>Spasi</kbd> Interaksi</span>
+          <span>•</span>
+          <span><kbd>Tab</kbd> Tugas</span>
+          <span>•</span>
+          <span><kbd>M</kbd> Bisu</span>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
